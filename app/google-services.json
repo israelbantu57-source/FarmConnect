@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1044478795767",
+    "project_id": "farmconnect-9f162",
+    "storage_bucket": "farmconnect-9f162.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1044478795767:android:75c4034935fde55f8558f2",
+        "android_client_info": {
+          "package_name": "com.example.farmconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgoVGubUIsJ_1r0Hpkh2aGWOHL0sJ6c3k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
